@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>26Q1仙卡复盘</title>
+<script src="https://lf26-cdn-tos.bytecdntp.com/cdn/expire-1-M/tailwindcss/3.0.23/tailwind.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Noto Sans SC',sans-serif;background:#000;color:#fff;overflow:hidden;user-select:none}
+.slides{width:100vw;height:100vh;position:relative;background:#0a0a0a}
+.slide{width:100%;height:100%;position:absolute;top:0;left:0;display:flex;align-items:center;justify-content:center;padding:2rem;opacity:0;transform:translateX(100%);transition:all .5s cubic-bezier(.4,0,.2,1);pointer-events:none;background:linear-gradient(135deg,#0a0a1a,#000)}
+.slide.active{opacity:1;transform:translateX(0);pointer-events:auto}
+.slide.prev{opacity:0;transform:translateX(-100%)}
+.ls{position:absolute;border-radius:50%;filter:blur(100px);opacity:.25;pointer-events:none}
+.ls-1{width:300px;height:300px;background:#3b82f6;top:-80px;right:-80px;animation:la 20s infinite}
+.ls-2{width:250px;height:250px;background:#8b5cf6;bottom:-60px;left:-60px;animation:lb 25s infinite}
+.ls-3{width:200px;height:200px;background:#06b6d4;top:50%;left:50%;transform:translate(-50%,-50%);animation:lc 18s infinite}
+@keyframes la{0%,100%{transform:translate(0,0)}25%{transform:translate(-40px,20px)}50%{transform:translate(20px,40px)}75%{transform:translate(40px,-20px)}}
+@keyframes lb{0%,100%{transform:translate(0,0)}33%{transform:translate(30px,-30px)}66%{transform:translate(-20px,20px)}}
+@keyframes lc{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.3)}}
+.content{position:relative;z-index:10;width:100%;text-align:center}
+.content h1{font-size:2.2rem;font-weight:900;line-height:1.3;letter-spacing:-.02em}
+.content h2{font-size:1.6rem;font-weight:800}
+.content p{color:#9ca3af;font-size:1rem;margin-top:.5rem}
+.content.text-left{text-align:left}
+.content.text-center{text-align:center}
+.big-num{font-size:5rem;font-weight:900;line-height:1}
+.big-num .unit{font-size:1.5rem;font-weight:400;margin-left:.3rem;color:#9ca3af}
+.sub{font-size:.9rem;color:#6b7280;margin-top:.8rem}
+.card-item{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:1rem;padding:1.2rem;margin-bottom:.8rem;text-align:left}
+.card-title{font-size:1.2rem;font-weight:700;margin-bottom:.4rem}
+.card-sub{font-size:.85rem;color:#9ca3af;line-height:1.6}
+.action-item{display:flex;align-items:flex-start;gap:.8rem;margin-bottom:1rem}
+.action-dot{width:8px;height:8px;border-radius:50%;background:#3b82f6;margin-top:.5rem;flex-shrink:0}
+.action-text{font-size:.95rem;color:#d1d5db;line-height:1.5}
+.dots{position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%);display:flex;gap:.5rem;z-index:100}
+.dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.25);cursor:pointer;transition:all .3s}
+.dot.active{background:#fff;transform:scale(1.4)}
+.pg{position:fixed;bottom:3rem;left:50%;transform:translateX(-50%);font-size:.75rem;color:rgba(255,255,255,.35);z-index:100}
+</style>
+</head>
+<body>
+<div class="slides" id="slides">
+<div class="slide active"><div class="ls ls-1"></div><div class="ls ls-2"></div><div class="ls ls-3"></div><div class="content"><h1>26Q1仙卡复盘</h1><p>品牌广告投放季度报告</p></div></div>
+<div class="slide"><div class="ls ls-1"></div><div class="content"><h1>整体表现：超预期完成</h1></div></div>
+<div class="slide"><div class="ls ls-1"></div><div class="ls ls-2"></div><div class="content text-center"><div class="big-num" style="color:#3b82f6">5.25<span class="unit">ROI</span></div><p class="sub">天猫官旗 ROI 5.25，环比+41%</p></div></div>
+<div class="slide"><div class="ls ls-2"></div><div class="content"><h1>天猫官旗：品牌+搜索双驱动</h1></div></div>
+<div class="slide"><div class="ls ls-1"></div><div class="content"><div class="card-item"><div class="card-title" style="color:#3b82f6">品牌广告 13.9万</div><div class="card-sub">ROI 5.76 | 转化率15.4%</div></div><div class="card-item"><div class="card-title" style="color:#8b5cf6">搜索广告 11.5万</div><div class="card-sub">ROI 4.7 | 竞品词ROI6.13</div></div></div></div>
+<div class="slide"><div class="ls ls-3"></div><div class="content"><div class="card-item"><div class="card-title" style="color:#10b981">竞品词 ROI 6.13</div><div class="card-sub">美皮护、仙卡兴趣重合度35%<br>核心收割品牌后链路人群</div></div><div class="card-item"><div class="card-title" style="color:#06b6d4">品类词 低成本扩量</div><div class="card-sub">点击成本比竞品词低44%<br>提升类目曝光与品牌认知</div></div></div></div>
+<div class="slide"><div class="ls ls-1"></div><div class="content"><h1>素材策略：场景 > 卖点</h1></div></div>
+<div class="slide"><div class="ls ls-1"></div><div class="ls ls-2"></div><div class="content text-center"><div class="big-num" style="color:#f59e0b">3.8%<span class="unit">CTR</span></div><p class="sub">剖腹产场景素材点击率最高</p></div></div>
+<div class="slide"><div class="ls ls-3"></div><div class="content"><div class="card-item"><div class="card-title" style="color:#ef4444">场景素材 CTR 3.8%</div><div class="card-sub">产后用户有明确祛疤需求<br>且存在祛疤焦虑</div></div><div class="card-item"><div class="card-title" style="color:#ec4899">卖点素材 CTR 3.74%</div><div class="card-sub">黄金2MM差异化卖点<br>加深品牌信任度</div></div></div></div>
+<div class="slide"><div class="ls ls-2"></div><div class="content"><h1>仙卡京东自营：搜索+推荐双引擎</h1></div></div>
+<div class="slide"><div class="ls ls-1"></div><div class="content"><div class="card-item"><div class="card-title" style="color:#3b82f6">搜索广告 5.5万</div><div class="card-sub">ROI 6.25 | 精准匹配核心词</div></div><div class="card-item"><div class="card-title" style="color:#8b5cf6">推荐广告 新增</div><div class="card-sub">品牌追投+新客转化</div></div></div></div>
+<div class="slide"><div class="ls ls-2"></div><div class="content"><div class="card-item"><div class="card-title" style="color:#10b981">12x3 主推款</div><div class="card-sub">ROI 7.03 | 转化率12.8%<br>点击成本仅4.24元</div></div><div class="card-item"><div class="card-title" style="color:#06b6d4">SKU分层策略</div><div class="card-sub">12x3引流 | 12x6扩复购<br>12x15利润款</div></div></div></div>
+<div class="slide"><div class="ls ls-3"></div><div class="content"><h1>施乐辉：伤口类目测试</h1></div></div>
+<div class="slide"><div class="ls ls-1"></div><div class="ls ls-2"></div><div class="content text-center"><div class="big-num" style="color:#ef4444">2.15<span class="unit">ROI</span></div><p class="sub">Q1投入3.2万，环比-9%</p></div></div>
+<div class="slide"><div class="ls ls-3"></div><div class="content"><div class="card-item"><div class="card-title" style="color:#ef4444">问题：转化率偏低</div><div class="card-sub">剖腹产礼盒客单高<br>转化率远低于疤痕类目</div></div><div class="card-item"><div class="card-title" style="color:#f59e0b">原因：人群不精准</div><div class="card-sub">伤口类目与仙卡用户<br>画像差异较大</div></div></div></div>
+<div class="slide"><div class="ls ls-1"></div><div class="content"><h1>运动测试：新场景探索</h1></div></div>
+<div class="slide"><div class="ls ls-1"></div><div class="ls ls-2"></div><div class="content text-center"><div class="big-num" style="color:#8b5cf6">2.6<span class="unit">ROI</span></div><p class="sub">3.15-4.14共投2.47万</p></div></div>
+<div class="slide"><div class="ls ls-2"></div><div class="content"><div class="card-item"><div class="card-title" style="color:#3b82f6">人群：徒步+跑步</div><div class="card-sub">徒步、滑雪、跑步兴趣<br>24-34岁精致女性</div></div><div class="card-item"><div class="card-title" style="color:#10b981">CTR 6.04%</div><div class="card-sub">户外场景素材点击率最高<br>具象化运动疤痕需求</div></div></div></div>
+<div class="slide"><div class="ls ls-1"></div><div class="content"><h1>Q2优化方向</h1></div></div>
+<div class="slide"><div class="ls ls-1"></div><div class="ls ls-2"></div><div class="content text-left"><div class="action-item"><div class="action-dot"></div><div class="action-text">天猫：测试卖点+场景组合素材</div></div><div class="action-item"><div class="action-dot"></div><div class="action-text">天猫：新增甲状腺/烧烫伤场景词</div></div><div class="action-item"><div class="action-dot"></div><div class="action-text">京东：12x3引流+12x6扩复购+12x15利润</div></div><div class="action-item"><div class="action-dot"></div><div class="action-text">运动测试：户外徒步场景规模化</div></div></div></div>
+<div class="slide"><div class="ls ls-1"></div><div class="ls ls-2"></div><div class="ls ls-3"></div><div class="content"><h1>仙卡26Q1复盘完成</h1><p>数据驱动，优化持续</p></div></div>
+</div>
+<div class="dots" id="dots"><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+<div class="pg" id="pg"></div>
+<script>
+var cur=0;
+var total=21;
+var slides=document.querySelectorAll(".slide");
+var dots=document.getElementById("dots").children;
+function update(){for(var i=0;i<slides.length;i++){slides[i].className="slide"+(i===cur?" active":i<cur?" prev":"");dots[i].className="dot"+(i===cur?" active":"");}document.getElementById("pg").textContent=(cur+1)+" / "+total;}
+function go(n){cur=n;update();}
+function next(){if(cur<total-1)cur++;update();}
+function prev(){if(cur>0)cur--;update();}
+document.addEventListener("keydown",function(e){if(e.key==="ArrowRight"||e.key===" ")next();if(e.key==="ArrowLeft")prev();});
+var sx=0;
+document.addEventListener("touchstart",function(e){sx=e.touches[0].clientX;});
+document.addEventListener("touchend",function(e){var d=sx-e.changedTouches[0].clientX;if(Math.abs(d)>50){if(d>0)next();else prev();}});
+update();
+</script>
+</body>
+</html>
